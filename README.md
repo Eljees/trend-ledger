@@ -12,7 +12,19 @@ It runs on GitHub Actions, with no server, no personal token and no runtime depe
 ## Fastest growing
 
 <!-- trends:start -->
-_The first snapshot has not run yet._
+_Last updated: 2026-12-28 (UTC)_
+
+### ai-agents
+
+**1 day:** not enough history yet.
+
+**7 days:** not enough history yet.
+
+### developer-tools
+
+**1 day:** not enough history yet.
+
+**7 days:** not enough history yet.
 <!-- trends:end -->
 
 ## Run your own
